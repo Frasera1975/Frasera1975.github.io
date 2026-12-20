@@ -1,6 +1,6 @@
 ---
 title: "Fraser Aitken, PhD"
-subtitle: "Assistant Professor, Jagiellonian University, Kraków"
+subtitle: "Assistant Professor<br>Department of Psychology / Centre for Brain Research<br>Jagiellonian University, Kraków, Poland"
 about:
   template: trestles
   # image: images/photo.jpg   # add a photo here when you have one
@@ -11,8 +11,9 @@ about:
     # - icon: envelope
     #   text: Email
     #   href: mailto:you@example.org
-    # - text: ORCID
-    #   href: https://orcid.org/0000-0000-0000-0000
+    - icon: person-badge
+      text: ORCID
+      href: https://orcid.org/0000-0001-9125-7327
     - icon: mortarboard
       text: Google Scholar
       href: https://scholar.google.com/citations?user=1MXXT0MAAAAJ

@@ -29,7 +29,7 @@ Predictions have to be learned. I've studied how the hippocampus picks up which 
 ::: {.theme-card}
 ## Blindness, plasticity and top-down processing
 
-In the ERC-funded BlindBrain project at Jagiellonian University, I study how visual experience shapes the way the brain is organised. My work looks at tactile information processing, working memory and expectation, and at blindness-related neuroplasticity, using behavioural and fMRI experiments with tactile stimulation.
+In the ERC-funded BlindBrain project at Jagiellonian University, working with Łukasz Bola, I study how visual experience shapes the way the brain is organised. My work looks at tactile information processing, working memory and expectation, and at blindness-related neuroplasticity, using behavioural and fMRI experiments with tactile stimulation.
 :::
 
 ::: {.theme-card}

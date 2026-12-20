@@ -1,0 +1,8 @@
+---
+title: "Publications"
+---
+
+This list is generated automatically from `publications.bib`. Links go to the publisher's version via DOI.
+
+::: {.pubs}
+:::

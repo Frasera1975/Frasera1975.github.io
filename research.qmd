@@ -1,0 +1,48 @@
+---
+title: "Research"
+---
+
+My research asks how the brain combines what it expects with what it senses. Predictions and top-down feedback are the common thread. Each theme below comes at the question from a different direction.
+
+::: {.theme-card}
+## Expectations and feedback in sensory cortex
+
+When we expect to see something, does the brain change how it processes the input, or only how we decide about it afterwards? Using 7T laminar fMRI, I've shown that expectations alone can evoke stimulus-specific activity in the deep layers of primary visual cortex, the layers that receive feedback. I've also shown that expectations about motion direction change processing at early stages of the visual system. This builds on my PhD work, which tested a predictive coding account of how the visual system integrates information over time, using computational models and behaviour.
+
+**Key papers**
+
+::: {.pubs keys="aitken2020deep,aitken2020motion"}
+:::
+:::
+
+::: {.theme-card}
+## Learning predictive associations
+
+Predictions have to be learned. I've studied how the hippocampus picks up which events predict which, as people learned new associations. Early in learning, hippocampal activity reflected prediction errors. As the associations were learned, it switched to representing the predictions themselves.
+
+**Key papers**
+
+::: {.pubs keys="aitken2022hippocampal"}
+:::
+:::
+
+::: {.theme-card}
+## Blindness, plasticity and top-down processing
+
+In the ERC-funded BlindBrain project at Jagiellonian University, I study how visual experience shapes the way the brain is organised. My work looks at tactile information processing, working memory and expectation, and at blindness-related neuroplasticity, using behavioural and fMRI experiments with tactile stimulation.
+:::
+
+::: {.theme-card}
+## Laminar fMRI and epilepsy
+
+Feedforward and feedback signals arrive in different layers of the cortex, so laminar fMRI can help tell them apart. At King's College London I developed 7T laminar fMRI methods to characterise connectivity across cortical layers in epilepsy, including work funded by Great Ormond Street Hospital Children's Charity on layer fMRI as a biomarker of epilepsy in children. I also worked on 7T imaging in a paediatric epilepsy cohort and on EEG source localisation using head models from low-field MRI.
+
+**Key papers**
+
+::: {.pubs keys="aitken2025laminar,vecchiato2025ultra,carmichael2023epilepsy"}
+:::
+:::
+
+## Methods
+
+I work with human neuroimaging across field strengths, from low-field (0.064T and 0.55T) to 3T and 7T MRI. That includes high-resolution laminar and surface-based fMRI analysis, multivariate pattern analysis, MEG and EEG with source localisation, and computational modelling (Bayesian estimation, Kalman filtering). I build reproducible analysis pipelines, mainly in MATLAB and Python.

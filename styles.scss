@@ -1,0 +1,18 @@
+/*-- scss:defaults --*/
+$primary: #1f5f8b;
+$font-family-sans-serif: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+$navbar-bg: #ffffff;
+$navbar-fg: #222222;
+$navbar-hl: $primary;
+$footer-bg: #ffffff;
+
+/*-- scss:rules --*/
+body { line-height: 1.65; }
+h1, h2, h3 { font-weight: 600; }
+.navbar { border-bottom: 1px solid #e5e5e5; }
+.pub-entry p { margin-bottom: 0.9rem; padding-left: 1.5em; text-indent: -1.5em; }
+.pub-list h2 { font-size: 1.2rem; margin-top: 2rem; border-bottom: 1px solid #e5e5e5; padding-bottom: .25rem; }
+.theme-card { border-left: 3px solid $primary; padding-left: 1rem; margin: 2rem 0; }
+.appointments dt { font-weight: 600; }
+.appointments dd { margin-bottom: 1rem; }
+a:focus-visible { outline: 2px solid $primary; outline-offset: 2px; }

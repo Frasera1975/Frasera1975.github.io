@@ -1,18 +1,44 @@
 /*-- scss:defaults --*/
-$primary: #1f5f8b;
-$font-family-sans-serif: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-$navbar-bg: #ffffff;
-$navbar-fg: #222222;
-$navbar-hl: $primary;
-$footer-bg: #ffffff;
+// Colours: change these three to restyle the whole site.
+$brand:  #0e5a60;   // deep teal: navbar, headings, links
+$tint:   #eef5f5;   // pale teal: card backgrounds, footer
+$accent: #c8553d;   // warm accent, used sparingly
+
+$primary: $brand;
+$link-color: $brand;
+$font-family-sans-serif: "Source Sans 3", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+$headings-font-family: "Source Serif 4", Georgia, serif;
+$headings-color: $brand;
+$navbar-bg: $brand;
+$navbar-fg: rgba(255,255,255,.85);
+$navbar-hl: #ffffff;
+$footer-bg: $tint;
+$footer-fg: #3d4a4b;
 
 /*-- scss:rules --*/
-body { line-height: 1.65; }
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap');
+
+body { line-height: 1.65; font-size: 1.0625rem; color: #1f2a2b; }
 h1, h2, h3 { font-weight: 600; }
-.navbar { border-bottom: 1px solid #e5e5e5; }
-.pub-entry p { margin-bottom: 0.9rem; padding-left: 1.5em; text-indent: -1.5em; }
-.pub-list h2 { font-size: 1.2rem; margin-top: 2rem; border-bottom: 1px solid #e5e5e5; padding-bottom: .25rem; }
-.theme-card { border-left: 3px solid $primary; padding-left: 1rem; margin: 2rem 0; }
-.appointments dt { font-weight: 600; }
+.navbar-title { font-family: $headings-font-family; font-weight: 600; color: #fff !important; }
+.navbar .nav-link.active { box-shadow: inset 0 -2px 0 $accent; }
+.quarto-title .title { color: $brand; }
+.subtitle { color: #4a5a5b; }
+
+.theme-card { background: $tint; border-left: 4px solid $brand; border-radius: 6px; padding: 1.25rem 1.5rem .5rem; margin: 1.75rem 0; }
+.theme-card h2 { margin-top: 0; border-bottom: none; }
+.theme-card strong { color: $brand; }
+
+.pub-entry p { margin-bottom: .9rem; padding-left: 1.5em; text-indent: -1.5em; }
+.pub-entry strong { color: $brand; }
+.pub-list h2 { font-size: 1.25rem; margin-top: 2rem; padding-bottom: .25rem; border-bottom: 2px solid $tint; }
+
+.appointments dt { font-weight: 600; color: $brand; }
 .appointments dd { margin-bottom: 1rem; }
-a:focus-visible { outline: 2px solid $primary; outline-offset: 2px; }
+
+.about-links .about-link { border-color: $brand; color: $brand; }
+.about-links .about-link:hover { background: $brand; color: #fff; }
+.btn-outline-primary:hover { color: #fff; }
+
+a { text-underline-offset: 2px; }
+a:focus-visible, .btn:focus-visible { outline: 2px solid $accent; outline-offset: 2px; }

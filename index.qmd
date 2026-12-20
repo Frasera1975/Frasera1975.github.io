@@ -19,7 +19,7 @@ about:
       href: https://scholar.google.com/citations?user=1MXXT0MAAAAJ
 ---
 
-I'm a cognitive neuroscientist. I study how predictions and top-down feedback shape what we perceive, and how the brain organises itself to make that possible.
+I'm a cognitive neuroscientist. I use neuroimaging to study how predictions and top-down feedback shape what we perceive, and how the brain organises itself to make that possible.
 
 It's now widely thought that the brain doesn't simply take in what arrives at the senses. Based on past experience, it is constantly predicting what it's about to see, hear or feel, and sending those predictions back to sensory areas as top-down feedback. What we perceive comes from combining those predictions with the incoming signal, with the brain paying most attention to the parts it didn't expect, the prediction errors. My work asks how this happens in the brain: where predictions show up, how they're learned, and how the layers of the cortex carry feedback and feedforward signals. I'm also interested in what happens when this system develops differently or goes awry, whether through developmental factors such as growing up without vision, or neurological ones such as epilepsy.
 

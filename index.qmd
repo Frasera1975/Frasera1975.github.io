@@ -1,0 +1,28 @@
+---
+title: "Fraser Aitken, PhD"
+subtitle: "Assistant Professor, Jagiellonian University, Kraków"
+about:
+  template: trestles
+  # image: images/photo.jpg   # add a photo here when you have one
+  links:
+    - icon: github
+      text: GitHub
+      href: https://github.com/Frasera1975
+    # - icon: envelope
+    #   text: Email
+    #   href: mailto:you@example.org
+    # - text: ORCID
+    #   href: https://orcid.org/0000-0000-0000-0000
+    # - text: Google Scholar
+    #   href: https://scholar.google.com/citations?user=XXXX
+---
+
+I'm a cognitive neuroscientist. I study how predictions and top-down feedback shape what we perceive, and how the brain organises itself to make that possible.
+
+The question that runs through my work is simple to state: how much of perception comes from what the brain expects, rather than from what arrives at the senses? I started on it in my PhD at the University of St Andrews, working with Justin Ales on a predictive coding account of how the visual system integrates information over time. At University College London, with Peter Kok, I used 3T and 7T fMRI and MEG to look at how prior expectations change activity in primary visual cortex, and how the hippocampus learns which events predict which.
+
+At King's College London, with David Carmichael, I developed 7T laminar fMRI methods for epilepsy, looking at connectivity across cortical layers, which is where feedback and feedforward signals can be told apart. I'm now an Assistant Professor at Jagiellonian University, working on the ERC-funded BlindBrain project. There I study touch, working memory and expectation, and how visual experience shapes the brain's organisation.
+
+Before moving into science, I spent 18 years as a structural engineer and engineering project manager in UK construction. A scholarship for students from areas with low participation in higher education supported my Master's at York.
+
+[Research](research.qmd){.btn .btn-outline-primary .btn-sm} [Publications](publications.qmd){.btn .btn-outline-primary .btn-sm} [CV](cv.qmd){.btn .btn-outline-primary .btn-sm}

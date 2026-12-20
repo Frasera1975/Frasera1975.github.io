@@ -1,0 +1,6 @@
+title: pubs
+author: Fraser Aitken
+version: 1.0.0
+contributes:
+  filters:
+    - pubs.lua

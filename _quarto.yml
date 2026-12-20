@@ -1,0 +1,37 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Fraser Aitken"
+  site-url: "https://frasera1975.github.io"
+  description: "Cognitive neuroscientist studying how predictions and top-down feedback shape perception and the brain."
+  navbar:
+    left:
+      - href: index.qmd
+        text: About
+      - href: research.qmd
+        text: Research
+      - href: publications.qmd
+        text: Publications
+      - href: cv.qmd
+        text: CV
+  page-footer:
+    center: |
+      Personal website of Fraser Aitken. This is not an official page of Jagiellonian University.
+
+format:
+  html:
+    theme: [cosmo, styles.scss]
+    toc: false
+    smooth-scroll: true
+    link-external-newwindow: false
+    grid:
+      body-width: 760px
+
+bibliography: publications.bib
+nocite: |
+  @*
+highlight-author: "Aitken, F"
+filters:
+  - pubs

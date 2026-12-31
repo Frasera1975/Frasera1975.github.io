@@ -47,7 +47,7 @@ Predictions have to be learned. I've studied how the hippocampus picks up which 
 
 *2015 to 2020 · University of St Andrews and University College London*
 
-When we expect to see something, does the brain change how it processes the input, or only how we decide about it afterwards? Using 7T laminar fMRI, I've shown that expectations alone can evoke stimulus-specific activity in the deep layers of primary visual cortex, the layers that receive feedback. I've also shown that expectations about motion direction change processing at early stages of the visual system. This builds on my PhD work, which tested a predictive coding account of how the visual system integrates information over time, using computational models and behaviour.
+When we expect to see something, does the brain change how it processes the input, or only how we decide about it afterwards? Using 7T laminar fMRI, I've shown that expectations alone can evoke stimulus-specific activity in the deep layers of primary visual cortex, the layers that receive feedback. I've also shown that expectations about motion direction change processing at early stages of the visual system. This builds on my PhD work, which tested a computational predictive coding account of how the visual system integrates information over time, using modelling and behavioural experiments.
 
 **Key papers**
 

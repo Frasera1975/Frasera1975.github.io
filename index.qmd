@@ -4,7 +4,7 @@ subtitle: "Assistant Professor<br>Department of Psychology / Centre for Brain Re
 image: images/photo.jpg
 image-alt: "Photo of Fraser Aitken"
 about:
-  template: trestles
+  template: jolla
   image-shape: round
   image-width: 14em
   links:

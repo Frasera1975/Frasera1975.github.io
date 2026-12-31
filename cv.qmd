@@ -37,13 +37,13 @@ Nov 2018 to Aug 2020
 
 ## Talks and presentations
 
-- 2025. *The potential of laminar fMRI in understanding epilepsy*. NIH.
-- 2024. *Laminar fMRI and generalised epilepsy*. Evelina Children's Hospital.
-- 2019. *Learning cross-modal predictions*. Society for Neuroscience, Chicago. Oral presentation.
-- 2017. *A predictive-coding account of serial dependence*. European Conference on Visual Perception, Berlin. Oral presentation.
-- 2017. *Quantifying sensory noise in serial-dependence experiments*. Vision Sciences Society, Clearwater, USA. Poster.
+- 2025\. *The potential of laminar fMRI in understanding epilepsy*. NIH.
+- 2024\. *Laminar fMRI and generalised epilepsy*. Evelina Children's Hospital.
+- 2019\. *Learning cross-modal predictions*. Society for Neuroscience, Chicago. Oral presentation.
+- 2017\. *A predictive-coding account of serial dependence*. European Conference on Visual Perception, Berlin. Oral presentation.
+- 2017\. *Quantifying sensory noise in serial-dependence experiments*. Vision Sciences Society, Clearwater, USA. Poster.
 
 ## Awards
 
-- 2017. Scholarship to attend the Neurotechnologies: Analysis of Neural Dynamic Data programme, Princeton University.
-- 2014. York Masters Opportunity Scholarship.
+- 2017\. Scholarship to attend the Neurotechnologies: Analysis of Neural Dynamic Data programme, Princeton University.
+- 2014\. York Masters Opportunity Scholarship.

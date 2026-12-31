@@ -33,6 +33,10 @@ News isn't set up yet. When you want it, the plan is a `news/` folder with one s
 - Photo: upload it as `images/photo.jpg`, then remove the `#` before the `image:` line in `index.qmd`.
 - Email, ORCID, Google Scholar: fill in the commented-out entries under `links:` in `index.qmd` and remove the `#`s.
 
+## A formatting tip
+
+In a bulleted list, a line that starts with a year and a full stop (`- 2025. Title`) is read as a numbered list. Write it as `- 2025\. Title` instead, as in `cv.qmd`.
+
 ## Preview locally (optional)
 
 Install Quarto, then run `quarto preview` in this folder.

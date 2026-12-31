@@ -1,8 +1,8 @@
 name: Build and deploy site
 
 on:
-  # Draft stage: deploys only when run by hand. On go-live this becomes
-  # `push: branches: [main]` so every commit redeploys.
+  push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:

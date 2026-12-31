@@ -30,7 +30,7 @@ News isn't set up yet. When you want it, the plan is a `news/` folder with one s
 
 ## Add a photo, email or profile links
 
-- Photo: upload it as `images/photo.jpg`, then remove the `#` before the `image:` line in `index.qmd`.
+- Photo: the About page shows a placeholder (`images/avatar.svg`). To use a photo, upload it to `images/` and change the `image:` line in `index.qmd` to point to it.
 - Email, ORCID, Google Scholar: fill in the commented-out entries under `links:` in `index.qmd` and remove the `#`s.
 
 ## A formatting tip

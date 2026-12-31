@@ -1,8 +1,8 @@
 ---
 title: "Fraser Aitken, PhD"
 subtitle: "Assistant Professor<br>Department of Psychology / Centre for Brain Research<br>Jagiellonian University, Kraków, Poland"
-image: images/photo.jpg
-image-alt: "Photo of Fraser Aitken"
+image: images/avatar.svg
+image-alt: "Fraser Aitken initials"
 about:
   template: jolla
   image-shape: round

@@ -8,12 +8,12 @@ about:
   image-shape: round
   image-width: 14em
   links:
+    - icon: envelope
+      text: fraser.aitken@uj.edu.pl
+      href: mailto:fraser.aitken@uj.edu.pl
     - icon: github
       text: GitHub
       href: https://github.com/Frasera1975
-    # - icon: envelope
-    #   text: Email
-    #   href: mailto:you@example.org
     - icon: person-badge
       text: ORCID
       href: https://orcid.org/0000-0001-9125-7327

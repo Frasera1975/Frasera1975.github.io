@@ -1,6 +1,6 @@
 # Fraser Aitken: personal website
 
-Built with [Quarto](https://quarto.org) and published to GitHub Pages by GitHub Actions. Every push to `main` rebuilds and redeploys the site, which takes about two minutes.
+Built with [Quarto](https://quarto.org) and published to GitHub Pages by GitHub Actions. Every push to `main` rebuilds and redeploys the site, which takes about two minutes. This needs Settings → Pages → Source set to **GitHub Actions** (not "Deploy from a branch").
 
 All text is in Markdown (`.qmd` files). You can edit them directly on github.com: open the file, click the pencil icon, edit, and commit. No software needed.
 

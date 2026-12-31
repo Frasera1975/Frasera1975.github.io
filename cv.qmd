@@ -35,8 +35,10 @@ Nov 2018 to Aug 2020
 
 - 2022, Co-I. Great Ormond Street Hospital Children's Charity: *Developing layer fMRI as a new biomarker of epilepsy in children for treatment optimisation*. £248,060.
 
-## Selected talks
+## Talks and presentations
 
+- 2025. *The potential of laminar fMRI in understanding epilepsy*. NIH.
+- 2024. *Laminar fMRI and generalised epilepsy*. Evelina Children's Hospital.
 - 2019. *Learning cross-modal predictions*. Society for Neuroscience, Chicago. Oral presentation.
 - 2017. *A predictive-coding account of serial dependence*. European Conference on Visual Perception, Berlin. Oral presentation.
 - 2017. *Quantifying sensory noise in serial-dependence experiments*. Vision Sciences Society, Clearwater, USA. Poster.

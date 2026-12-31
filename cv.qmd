@@ -2,8 +2,8 @@
 title: "CV"
 ---
 
-<!-- Add your CV as files/cv.pdf, then uncomment the next line. -->
-<!-- [Download full CV (PDF)](files/cv.pdf){.btn .btn-primary} -->
+<!-- To update: replace files/cv.pdf with a new PDF of the same name. -->
+[Download full CV (PDF)](files/cv.pdf){.btn .btn-primary}
 
 ## Appointments
 

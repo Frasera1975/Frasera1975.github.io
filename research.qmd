@@ -2,21 +2,37 @@
 title: "Research"
 ---
 
-My research asks how the brain combines what it expects with what it senses. Predictions and top-down feedback are the common thread. Each theme below comes at the question from a different direction.
+My research asks how the brain combines what it expects with what it senses. Predictions and top-down feedback are the common thread. Below is what I'm working on now, followed by my earlier work, most recent first.
+
+## Current research
 
 ::: {.theme-card}
-## Expectations and feedback in sensory cortex
+### Blindness, plasticity and top-down processing
 
-When we expect to see something, does the brain change how it processes the input, or only how we decide about it afterwards? Using 7T laminar fMRI, I've shown that expectations alone can evoke stimulus-specific activity in the deep layers of primary visual cortex, the layers that receive feedback. I've also shown that expectations about motion direction change processing at early stages of the visual system. This builds on my PhD work, which tested a predictive coding account of how the visual system integrates information over time, using computational models and behaviour.
+*2026 to now · Jagiellonian University, ERC BlindBrain project*
+
+In the ERC-funded BlindBrain project at Jagiellonian University, working with Łukasz Bola, I study how visual experience, or the lack of it, shapes the way the brain is organised, and what that means for top-down processing. Rather than focusing on one sense, we use whatever lets us change the feedback the brain relies on: touch, hearing, language and numerical tasks, along with manipulations of working memory and expectation. I combine these with behavioural and fMRI experiments to study blindness-related neuroplasticity.
+:::
+
+## Earlier work
+
+::: {.theme-card}
+### Laminar fMRI and epilepsy
+
+*2020 to 2026 · King's College London*
+
+Feedforward and feedback signals arrive in different layers of the cortex, so laminar fMRI can help tell them apart. At King's College London I developed 7T laminar fMRI methods to characterise connectivity across cortical layers in epilepsy, including work funded by Great Ormond Street Hospital Children's Charity on layer fMRI as a biomarker of epilepsy in children. I also worked on 7T imaging in a paediatric epilepsy cohort and on EEG source localisation using head models from low-field MRI.
 
 **Key papers**
 
-::: {.pubs keys="aitken2020deep,aitken2020motion"}
+::: {.pubs keys="aitken2025laminar,vecchiato2025ultra,carmichael2023epilepsy"}
 :::
 :::
 
 ::: {.theme-card}
-## Learning predictive associations
+### Learning predictive associations
+
+*2018 to 2020 · University College London*
 
 Predictions have to be learned. I've studied how the hippocampus picks up which events predict which, as people learned new associations. Early in learning, hippocampal activity reflected prediction errors. As the associations were learned, it switched to representing the predictions themselves.
 
@@ -27,19 +43,15 @@ Predictions have to be learned. I've studied how the hippocampus picks up which 
 :::
 
 ::: {.theme-card}
-## Blindness, plasticity and top-down processing
+### Expectations and feedback in sensory cortex
 
-In the ERC-funded BlindBrain project at Jagiellonian University, working with Łukasz Bola, I study how visual experience, or the lack of it, shapes the way the brain is organised, and what that means for top-down processing. Rather than focusing on one sense, we use whatever lets us change the feedback the brain relies on: touch, hearing, language and numerical tasks, along with manipulations of working memory and expectation. I combine these with behavioural and fMRI experiments to study blindness-related neuroplasticity.
-:::
+*2015 to 2020 · University of St Andrews and University College London*
 
-::: {.theme-card}
-## Laminar fMRI and epilepsy
-
-Feedforward and feedback signals arrive in different layers of the cortex, so laminar fMRI can help tell them apart. At King's College London I developed 7T laminar fMRI methods to characterise connectivity across cortical layers in epilepsy, including work funded by Great Ormond Street Hospital Children's Charity on layer fMRI as a biomarker of epilepsy in children. I also worked on 7T imaging in a paediatric epilepsy cohort and on EEG source localisation using head models from low-field MRI.
+When we expect to see something, does the brain change how it processes the input, or only how we decide about it afterwards? Using 7T laminar fMRI, I've shown that expectations alone can evoke stimulus-specific activity in the deep layers of primary visual cortex, the layers that receive feedback. I've also shown that expectations about motion direction change processing at early stages of the visual system. This builds on my PhD work, which tested a predictive coding account of how the visual system integrates information over time, using computational models and behaviour.
 
 **Key papers**
 
-::: {.pubs keys="aitken2025laminar,vecchiato2025ultra,carmichael2023epilepsy"}
+::: {.pubs keys="aitken2020deep,aitken2020motion"}
 :::
 :::
 
